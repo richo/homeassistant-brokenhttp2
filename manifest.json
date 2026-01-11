@@ -1,0 +1,12 @@
+{
+  "domain": "brokenhttp2",
+  "name": "brokenhttp2",
+  "codeowners": ["@richo"],
+  "dependencies": [],
+  "documentation": "https://github.com/richo/homeassistant-brokenhttp2/wiki",
+  "iot_class": "cloud_polling",
+  "integration_type": "hub",
+  "requirements": [],
+  "version": "0.0.1",
+  "issue_tracker": "https://github.com/richo/homeassistant-brokenhttp2/issues"
+}
